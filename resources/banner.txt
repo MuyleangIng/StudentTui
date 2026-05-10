@@ -1,0 +1,2 @@
+Student Management TUI
+Modern C++20 terminal dashboard powered by FTXUI.

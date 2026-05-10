@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+.DS_Store
+*.db
+*.db-shm
+*.db-wal
+exports/*.csv
+!exports/.gitkeep
+!exports/students_export.csv
